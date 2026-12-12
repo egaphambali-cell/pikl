@@ -1,0 +1,280 @@
+{
+  "invoice_01.png": {
+    "vendor_name": "Toko Sinar Jaya",
+    "invoice_number": "INV-20266305",
+    "date": "2026-03-13",
+    "currency": "IDR",
+    "subtotal": 864000,
+    "tax": 95040,
+    "total": 959040,
+    "items": [
+      {
+        "description": "Kertas A4 80gsm",
+        "quantity": 3,
+        "unit_price": 45000,
+        "amount": 135000
+      },
+      {
+        "description": "Tinta Printer",
+        "quantity": 5,
+        "unit_price": 120000,
+        "amount": 600000
+      },
+      {
+        "description": "Hosting 1 Bulan",
+        "quantity": 1,
+        "unit_price": 99000,
+        "amount": 99000
+      },
+      {
+        "description": "Teh Botol",
+        "quantity": 5,
+        "unit_price": 6000,
+        "amount": 30000
+      }
+    ]
+  },
+  "invoice_02.png": {
+    "vendor_name": "CV Mitra Abadi",
+    "invoice_number": "INV-20264517",
+    "date": "2026-01-03",
+    "currency": "IDR",
+    "subtotal": 2003000,
+    "tax": 220330,
+    "total": 2223330,
+    "items": [
+      {
+        "description": "Cetak Foto 4R",
+        "quantity": 1,
+        "unit_price": 3000,
+        "amount": 3000
+      },
+      {
+        "description": "Tinta Printer",
+        "quantity": 5,
+        "unit_price": 120000,
+        "amount": 600000
+      },
+      {
+        "description": "Jasa Desain",
+        "quantity": 4,
+        "unit_price": 350000,
+        "amount": 1400000
+      }
+    ]
+  },
+  "invoice_03.png": {
+    "vendor_name": "Kopi Senja",
+    "invoice_number": "INV-20261968",
+    "date": "2026-10-04",
+    "currency": "IDR",
+    "subtotal": 34500,
+    "tax": 3795,
+    "total": 38295,
+    "items": [
+      {
+        "description": "Teh Botol",
+        "quantity": 5,
+        "unit_price": 6000,
+        "amount": 30000
+      },
+      {
+        "description": "Map Folder",
+        "quantity": 1,
+        "unit_price": 4500,
+        "amount": 4500
+      }
+    ]
+  },
+  "invoice_04.png": {
+    "vendor_name": "PT Karya Digital Nusantara",
+    "invoice_number": "INV-20267499",
+    "date": "2026-01-08",
+    "currency": "IDR",
+    "subtotal": 385000,
+    "tax": 42350,
+    "total": 427350,
+    "items": [
+      {
+        "description": "Hosting 1 Bulan",
+        "quantity": 3,
+        "unit_price": 99000,
+        "amount": 297000
+      },
+      {
+        "description": "Kopi Susu",
+        "quantity": 4,
+        "unit_price": 22000,
+        "amount": 88000
+      }
+    ]
+  },
+  "invoice_05.png": {
+    "vendor_name": "Warung Bu Rina",
+    "invoice_number": "INV-20263363",
+    "date": "2026-09-04",
+    "currency": "IDR",
+    "subtotal": 1324000,
+    "tax": 145640,
+    "total": 1469640,
+    "items": [
+      {
+        "description": "Ganti Oli",
+        "quantity": 5,
+        "unit_price": 85000,
+        "amount": 425000
+      },
+      {
+        "description": "Hosting 1 Bulan",
+        "quantity": 5,
+        "unit_price": 99000,
+        "amount": 495000
+      },
+      {
+        "description": "Kopi Susu",
+        "quantity": 2,
+        "unit_price": 22000,
+        "amount": 44000
+      },
+      {
+        "description": "Tinta Printer",
+        "quantity": 3,
+        "unit_price": 120000,
+        "amount": 360000
+      }
+    ]
+  },
+  "invoice_06.png": {
+    "vendor_name": "Bengkel Maju Motor",
+    "invoice_number": "INV-20262596",
+    "date": "2026-09-23",
+    "currency": "IDR",
+    "subtotal": 230000,
+    "tax": 25300,
+    "total": 255300,
+    "items": [
+      {
+        "description": "Nasi Goreng",
+        "quantity": 5,
+        "unit_price": 28000,
+        "amount": 140000
+      },
+      {
+        "description": "Kertas A4 80gsm",
+        "quantity": 2,
+        "unit_price": 45000,
+        "amount": 90000
+      }
+    ]
+  },
+  "invoice_07.png": {
+    "vendor_name": "Apotek Sehat Sentosa",
+    "invoice_number": "INV-20269133",
+    "date": "2026-11-18",
+    "currency": "IDR",
+    "subtotal": 437000,
+    "tax": 48070,
+    "total": 485070,
+    "items": [
+      {
+        "description": "Vitamin C",
+        "quantity": 4,
+        "unit_price": 38000,
+        "amount": 152000
+      },
+      {
+        "description": "Pupuk 5kg",
+        "quantity": 3,
+        "unit_price": 67000,
+        "amount": 201000
+      },
+      {
+        "description": "Nasi Goreng",
+        "quantity": 3,
+        "unit_price": 28000,
+        "amount": 84000
+      }
+    ]
+  },
+  "invoice_08.png": {
+    "vendor_name": "Studio Foto Lensa",
+    "invoice_number": "INV-20265070",
+    "date": "2026-03-23",
+    "currency": "IDR",
+    "subtotal": 500000,
+    "tax": 55000,
+    "total": 555000,
+    "items": [
+      {
+        "description": "Tinta Printer",
+        "quantity": 3,
+        "unit_price": 120000,
+        "amount": 360000
+      },
+      {
+        "description": "Nasi Goreng",
+        "quantity": 5,
+        "unit_price": 28000,
+        "amount": 140000
+      }
+    ]
+  },
+  "invoice_09.png": {
+    "vendor_name": "UD Tani Makmur",
+    "invoice_number": "INV-20269111",
+    "date": "2026-06-24",
+    "currency": "IDR",
+    "subtotal": 705000,
+    "tax": 77550,
+    "total": 782550,
+    "items": [
+      {
+        "description": "Ganti Oli",
+        "quantity": 1,
+        "unit_price": 85000,
+        "amount": 85000
+      },
+      {
+        "description": "Nasi Goreng",
+        "quantity": 5,
+        "unit_price": 28000,
+        "amount": 140000
+      },
+      {
+        "description": "Tinta Printer",
+        "quantity": 4,
+        "unit_price": 120000,
+        "amount": 480000
+      }
+    ]
+  },
+  "invoice_10.png": {
+    "vendor_name": "Nusa Print & Copy",
+    "invoice_number": "INV-20263702",
+    "date": "2026-06-05",
+    "currency": "IDR",
+    "subtotal": 600000,
+    "tax": 66000,
+    "total": 666000,
+    "items": [
+      {
+        "description": "Cetak Foto 4R",
+        "quantity": 5,
+        "unit_price": 3000,
+        "amount": 15000
+      },
+      {
+        "description": "Kertas A4 80gsm",
+        "quantity": 5,
+        "unit_price": 45000,
+        "amount": 225000
+      },
+      {
+        "description": "Tinta Printer",
+        "quantity": 3,
+        "unit_price": 120000,
+        "amount": 360000
+      }
+    ]
+  }
+}
