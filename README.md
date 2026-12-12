@@ -1,10 +1,8 @@
 # pikl: Invoice & Receipt Extractor
 
 Upload an invoice or receipt (PNG / JPG / PDF) and get **validated, structured JSON** back, ready to download as CSV
-or push to Google Sheets. Built on LLM APIs (Gemini or Claude), with retries, caching, accuracy benchmarking and
-cost/latency tracking.
-
-> Live demo: _add your deployed link here_
+or push to Google Sheets. Powered by the Gemini API (the Claude API is supported as an alternative provider), with retries, caching,
+accuracy benchmarking and cost/latency tracking.
 
 ![pikl: extract page with the draggable desktop](docs/extract.png)
 
@@ -35,7 +33,7 @@ HIDE_HISTORY = "1"   # public demo: hide the History tab and don't store uploade
 
 ```bash
 pip install -r requirements.txt
-cp .env.example .env        # add GEMINI_API_KEY (free key at https://aistudio.google.com/apikey)
+cp .env.example .env        # Windows: copy .env.example .env. Then add GEMINI_API_KEY (free key at https://aistudio.google.com/apikey)
 streamlit run app.py
 ```
 
@@ -53,10 +51,10 @@ external server. The theme lives in `app.py` (CSS block) and `.streamlit/config.
 
 ![Invoice history with image and CSV preview](docs/history.png)
 
-### Branding
+### Logo
 
-Put your own logo at `assets/logo.png` (a wide, horizontal image works best, transparent background is nicest;
-`.svg`, `.jpg` and `.webp` also work). Without a logo file the app shows the text "pikl".
+The pikl logo is `assets/logo.png` and appears in the sticky head bar. A file named `logo.svg`, `logo.jpg` or `logo.webp`
+works too. If no logo file is found, the app shows the text "pikl" instead.
 
 ## Accuracy benchmark
 
@@ -99,7 +97,7 @@ python test_app.py         # offline UI test (Streamlit AppTest): tabs, history,
 | --- | --- |
 | `extractor.py` | Provider calls, validation, retry/backoff, cache, logging |
 | `app.py` | Streamlit UI |
-| `assets/` | Your logo (`logo.png`) and optional `favicon.png` |
+| `assets/` | The pikl logo and the embedded fonts (Inter, Pixelify Sans) |
 | `evaluate.py` | Accuracy benchmark against ground truth |
 | `generate_samples.py` | Creates the synthetic sample set |
 | `apps_script.gs` | Google Sheets webhook receiver |
