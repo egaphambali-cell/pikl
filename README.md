@@ -1,6 +1,6 @@
 # pikl
 
-**AI invoice and receipt extractor.** Upload an invoice or receipt (PNG, JPG or PDF), and pikl reads it with the Gemini API, validates the result against a schema, and returns clean structured data you can edit, download as CSV, or send to Google Sheets.
+**AI invoice and receipt extractor (Pick and Pull).** Upload an invoice or receipt (PNG, JPG or PDF), and pikl reads it with the Gemini API, validates the result against a schema, and returns clean structured data you can edit, download as CSV, or send to Google Sheets.
 
 ![pikl: extract page with the draggable desktop](docs/extract.png)
 
