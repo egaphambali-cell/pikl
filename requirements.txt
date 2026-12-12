@@ -1,0 +1,6 @@
+streamlit>=1.68
+pydantic>=2.5
+requests>=2.31
+pandas>=2.0
+python-dotenv>=1.0
+Pillow>=10.1   # only needed for generate_samples.py
